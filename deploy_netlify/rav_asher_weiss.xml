@@ -24,17 +24,17 @@
       <itunes:email>matthewjmiller07@gmail.com</itunes:email>
     </itunes:owner>
     <item>
-      <title>The Light of Chanukah</title>
-      <guid isPermaLink="false">494823</guid>
-      <link>https://www.torahanytime.com/lectures/494823</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The Light of Chanukah</description>
-      <itunes:summary>The Light of Chanukah</itunes:summary>
-      <itunes:subtitle>The Light of Chanukah</itunes:subtitle>
+      <title>  שיחת הכנה לחנוכה בקהילת חיי נפש (יידיש)</title>
+      <guid isPermaLink="false">495223</guid>
+      <link>https://www.torahanytime.com/lectures/495223</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description>  שיחת הכנה לחנוכה בקהילת חיי נפש (יידיש)</description>
+      <itunes:summary>  שיחת הכנה לחנוכה בקהילת חיי נפש (יידיש)</itunes:summary>
+      <itunes:subtitle>  שיחת הכנה לחנוכה בקהילת חיי נפש (יידיש)</itunes:subtitle>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:33:45</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/494823/494823-tp5myq.mp3" length="20247028" type="audio/mpeg"/>
+      <itunes:duration>00:57:10</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/495223/495223-tp9hwi.mp3" length="34297818" type="audio/mpeg"/>
     </item>
     <item>
       <title>Parshas Vayishlach: How did Yaakov Marry Two Sisters?</title>
@@ -61,6 +61,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:06:09</itunes:duration>
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/494792/494792-tp5d3k.mp3" length="3695178" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>The Light of Chanukah</title>
+      <guid isPermaLink="false">494823</guid>
+      <link>https://www.torahanytime.com/lectures/494823</link>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>The Light of Chanukah</description>
+      <itunes:summary>The Light of Chanukah</itunes:summary>
+      <itunes:subtitle>The Light of Chanukah</itunes:subtitle>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:33:45</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/494823/494823-tp5myq.mp3" length="20247028" type="audio/mpeg"/>
     </item>
     <item>
       <title>מסר קצר לפרשת וישלח </title>
@@ -336,6 +349,19 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/489143/489143-to6sy7.mp3" length="46254860" type="audio/mpeg"/>
     </item>
     <item>
+      <title>Short Thought on Parshas Chayei Sarah</title>
+      <guid isPermaLink="false">489508</guid>
+      <link>https://www.torahanytime.com/lectures/489508</link>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Short Thought on Parshas Chayei Sarah</description>
+      <itunes:summary>Short Thought on Parshas Chayei Sarah</itunes:summary>
+      <itunes:subtitle>Short Thought on Parshas Chayei Sarah</itunes:subtitle>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:06:31</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/489508/489508-to2qct.mp3" length="6262410" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>One Who Can't Make a Bracha before Eating</title>
       <guid isPermaLink="false">489345</guid>
       <link>https://www.torahanytime.com/lectures/489345</link>
@@ -360,19 +386,6 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:08:22</itunes:duration>
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/489346/489346-to1uzx.mp3" length="8031882" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Short Thought on Parshas Chayei Sarah</title>
-      <guid isPermaLink="false">489508</guid>
-      <link>https://www.torahanytime.com/lectures/489508</link>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Short Thought on Parshas Chayei Sarah</description>
-      <itunes:summary>Short Thought on Parshas Chayei Sarah</itunes:summary>
-      <itunes:subtitle>Short Thought on Parshas Chayei Sarah</itunes:subtitle>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:06:31</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/489508/489508-to2qct.mp3" length="6262410" type="audio/mpeg"/>
     </item>
     <item>
       <title>Summeray of Halachos Safek Berachos Lehakel </title>
@@ -466,19 +479,6 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/487173/487173-tnovmn.mp3" length="6900618" type="audio/mpeg"/>
     </item>
     <item>
-      <title> הלכות נדה #26 דיני הרחקות סימן קצ״ה </title>
-      <guid isPermaLink="false">486023</guid>
-      <link>https://www.torahanytime.com/lectures/486023</link>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
-      <description> הלכות נדה #26 דיני הרחקות סימן קצ״ה </description>
-      <itunes:summary> הלכות נדה #26 דיני הרחקות סימן קצ״ה </itunes:summary>
-      <itunes:subtitle> הלכות נדה #26 דיני הרחקות סימן קצ״ה </itunes:subtitle>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:28:35</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/486023/486023-tnil6n.mp3" length="27447690" type="audio/mpeg"/>
-    </item>
-    <item>
       <title> Agudah Zoom Shiur: Aveirah Lishma</title>
       <guid isPermaLink="false">486019</guid>
       <link>https://www.torahanytime.com/lectures/486019</link>
@@ -503,6 +503,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:43:58</itunes:duration>
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/486157/486157-tnjabr.mp3" length="42202890" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title> הלכות נדה #26 דיני הרחקות סימן קצ״ה </title>
+      <guid isPermaLink="false">486023</guid>
+      <link>https://www.torahanytime.com/lectures/486023</link>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0000</pubDate>
+      <description> הלכות נדה #26 דיני הרחקות סימן קצ״ה </description>
+      <itunes:summary> הלכות נדה #26 דיני הרחקות סימן קצ״ה </itunes:summary>
+      <itunes:subtitle> הלכות נדה #26 דיני הרחקות סימן קצ״ה </itunes:subtitle>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:28:35</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/486023/486023-tnil6n.mp3" length="27447690" type="audio/mpeg"/>
     </item>
     <item>
       <title>Thoughts on My Mother’s 5th Yahrtzeit</title>
@@ -531,19 +544,6 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/485922/485922-tnhgw8.mp3" length="54646026" type="audio/mpeg"/>
     </item>
     <item>
-      <title>Parshas Lech Lecha: Yishuv Eretz Yisrael &amp; Kibbud Av V'Eim (@YTC)</title>
-      <guid isPermaLink="false">485553</guid>
-      <link>https://www.torahanytime.com/lectures/485553</link>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Parshas Lech Lecha: Yishuv Eretz Yisrael &amp; Kibbud Av V'Eim (@YTC)</description>
-      <itunes:summary>Parshas Lech Lecha: Yishuv Eretz Yisrael &amp; Kibbud Av V'Eim (@YTC)</itunes:summary>
-      <itunes:subtitle>Parshas Lech Lecha: Yishuv Eretz Yisrael &amp; Kibbud Av V'Eim (@YTC)</itunes:subtitle>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:51:22</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/485553/485553-tncy7x.mp3" length="49307274" type="audio/mpeg"/>
-    </item>
-    <item>
       <title>Thoughts on Parshas Lech Lecha</title>
       <guid isPermaLink="false">485548</guid>
       <link>https://www.torahanytime.com/lectures/485548</link>
@@ -555,6 +555,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:16:04</itunes:duration>
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/485548/485548-tncxc6.mp3" length="15417354" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Parshas Lech Lecha: Yishuv Eretz Yisrael &amp; Kibbud Av V'Eim (@YTC)</title>
+      <guid isPermaLink="false">485553</guid>
+      <link>https://www.torahanytime.com/lectures/485553</link>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Parshas Lech Lecha: Yishuv Eretz Yisrael &amp; Kibbud Av V'Eim (@YTC)</description>
+      <itunes:summary>Parshas Lech Lecha: Yishuv Eretz Yisrael &amp; Kibbud Av V'Eim (@YTC)</itunes:summary>
+      <itunes:subtitle>Parshas Lech Lecha: Yishuv Eretz Yisrael &amp; Kibbud Av V'Eim (@YTC)</itunes:subtitle>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:51:22</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/485553/485553-tncy7x.mp3" length="49307274" type="audio/mpeg"/>
     </item>
     <item>
       <title>Short Thought on Parshas Lech Lecha</title>
@@ -570,19 +583,6 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/485257/485257-tnb9gp.mp3" length="10385418" type="audio/mpeg"/>
     </item>
     <item>
-      <title>The Book of our Forefathers (@ Yeshivas Ohr Somayach) </title>
-      <guid isPermaLink="false">485090</guid>
-      <link>https://www.torahanytime.com/lectures/485090</link>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-      <description>The Book of our Forefathers (@ Yeshivas Ohr Somayach) </description>
-      <itunes:summary>The Book of our Forefathers (@ Yeshivas Ohr Somayach) </itunes:summary>
-      <itunes:subtitle>The Book of our Forefathers (@ Yeshivas Ohr Somayach) </itunes:subtitle>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:31:32</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/485090/485090-tn9vmg.mp3" length="30280074" type="audio/mpeg"/>
-    </item>
-    <item>
       <title>Pas Akum: Non-religious Jews &amp; Bread Crumbs (@ Kollel Nota Besochenu Ohr Somayach)</title>
       <guid isPermaLink="false">485081</guid>
       <link>https://www.torahanytime.com/lectures/485081</link>
@@ -594,6 +594,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:42:58</itunes:duration>
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/485081/485081-tn9rp2.mp3" length="41247882" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>The Book of our Forefathers (@ Yeshivas Ohr Somayach) </title>
+      <guid isPermaLink="false">485090</guid>
+      <link>https://www.torahanytime.com/lectures/485090</link>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+      <description>The Book of our Forefathers (@ Yeshivas Ohr Somayach) </description>
+      <itunes:summary>The Book of our Forefathers (@ Yeshivas Ohr Somayach) </itunes:summary>
+      <itunes:subtitle>The Book of our Forefathers (@ Yeshivas Ohr Somayach) </itunes:subtitle>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:31:32</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/485090/485090-tn9vmg.mp3" length="30280074" type="audio/mpeg"/>
     </item>
     <item>
       <title>The Status of Non-Religious Jews Nowadays</title>
@@ -635,19 +648,6 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/484292/484292-tn4em7.mp3" length="54921354" type="audio/mpeg"/>
     </item>
     <item>
-      <title>Parshas Noach: Can a Non-Jew Learn Torah?</title>
-      <guid isPermaLink="false">483923</guid>
-      <link>https://www.torahanytime.com/lectures/483923</link>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Parshas Noach: Can a Non-Jew Learn Torah?</description>
-      <itunes:summary>Parshas Noach: Can a Non-Jew Learn Torah?</itunes:summary>
-      <itunes:subtitle>Parshas Noach: Can a Non-Jew Learn Torah?</itunes:subtitle>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:35:18</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/483923/483923-tmzu2g.mp3" length="33885834" type="audio/mpeg"/>
-    </item>
-    <item>
       <title>Short Thought on Parshas Noach</title>
       <guid isPermaLink="false">483904</guid>
       <link>https://www.torahanytime.com/lectures/483904</link>
@@ -674,17 +674,17 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/483938/483938-tmzzl9.mp3" length="8807562" type="audio/mpeg"/>
     </item>
     <item>
-      <title> ?מסר קצר לפרשת נח: האם יהודי יכול להתגייר</title>
-      <guid isPermaLink="false">483793</guid>
-      <link>https://www.torahanytime.com/lectures/483793</link>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
-      <description> ?מסר קצר לפרשת נח: האם יהודי יכול להתגייר</description>
-      <itunes:summary> ?מסר קצר לפרשת נח: האם יהודי יכול להתגייר</itunes:summary>
-      <itunes:subtitle> ?מסר קצר לפרשת נח: האם יהודי יכול להתגייר</itunes:subtitle>
+      <title>Parshas Noach: Can a Non-Jew Learn Torah?</title>
+      <guid isPermaLink="false">483923</guid>
+      <link>https://www.torahanytime.com/lectures/483923</link>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Parshas Noach: Can a Non-Jew Learn Torah?</description>
+      <itunes:summary>Parshas Noach: Can a Non-Jew Learn Torah?</itunes:summary>
+      <itunes:subtitle>Parshas Noach: Can a Non-Jew Learn Torah?</itunes:subtitle>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:09:20</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/483793/483793-tmyuxc.mp3" length="8966154" type="audio/mpeg"/>
+      <itunes:duration>00:35:18</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/483923/483923-tmzu2g.mp3" length="33885834" type="audio/mpeg"/>
     </item>
     <item>
       <title>  הלכות נדה #25 פתיחה לדיני הרחקות</title>
@@ -700,17 +700,17 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/483660/483660-tmy7zt.mp3" length="29657226" type="audio/mpeg"/>
     </item>
     <item>
-      <title>Introduction to Basar B'Chalav (@ Kollel Zichron HMC)</title>
-      <guid isPermaLink="false">482846</guid>
-      <link>https://www.torahanytime.com/lectures/482846</link>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Introduction to Basar B'Chalav (@ Kollel Zichron HMC)</description>
-      <itunes:summary>Introduction to Basar B'Chalav (@ Kollel Zichron HMC)</itunes:summary>
-      <itunes:subtitle>Introduction to Basar B'Chalav (@ Kollel Zichron HMC)</itunes:subtitle>
+      <title> ?מסר קצר לפרשת נח: האם יהודי יכול להתגייר</title>
+      <guid isPermaLink="false">483793</guid>
+      <link>https://www.torahanytime.com/lectures/483793</link>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+      <description> ?מסר קצר לפרשת נח: האם יהודי יכול להתגייר</description>
+      <itunes:summary> ?מסר קצר לפרשת נח: האם יהודי יכול להתגייר</itunes:summary>
+      <itunes:subtitle> ?מסר קצר לפרשת נח: האם יהודי יכול להתגייר</itunes:subtitle>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:48:52</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/482846/482846-tmsjbe.mp3" length="46909962" type="audio/mpeg"/>
+      <itunes:duration>00:09:20</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/483793/483793-tmyuxc.mp3" length="8966154" type="audio/mpeg"/>
     </item>
     <item>
       <title> פרשת נח: נכרי שעסק בתורה חייב מיתה </title>
@@ -726,6 +726,19 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/482987/482987-tmtb2l.mp3" length="54913674" type="audio/mpeg"/>
     </item>
     <item>
+      <title>Introduction to Basar B'Chalav (@ Kollel Zichron HMC)</title>
+      <guid isPermaLink="false">482846</guid>
+      <link>https://www.torahanytime.com/lectures/482846</link>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Introduction to Basar B'Chalav (@ Kollel Zichron HMC)</description>
+      <itunes:summary>Introduction to Basar B'Chalav (@ Kollel Zichron HMC)</itunes:summary>
+      <itunes:subtitle>Introduction to Basar B'Chalav (@ Kollel Zichron HMC)</itunes:subtitle>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:48:52</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/482846/482846-tmsjbe.mp3" length="46909962" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Short Thought on Parshas Bereishis</title>
       <guid isPermaLink="false">482639</guid>
       <link>https://www.torahanytime.com/lectures/482639</link>
@@ -739,19 +752,6 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/482639/482639-tmqkki.mp3" length="5809290" type="audio/mpeg"/>
     </item>
     <item>
-      <title>Parshas Noach: Mitzvas Piryah V’rivyah</title>
-      <guid isPermaLink="false">482746</guid>
-      <link>https://www.torahanytime.com/lectures/482746</link>
-      <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Parshas Noach: Mitzvas Piryah V’rivyah</description>
-      <itunes:summary>Parshas Noach: Mitzvas Piryah V’rivyah</itunes:summary>
-      <itunes:subtitle>Parshas Noach: Mitzvas Piryah V’rivyah</itunes:subtitle>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:54:45</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/482746/482746-tmrf23.mp3" length="52555914" type="audio/mpeg"/>
-    </item>
-    <item>
       <title> עצרת זיכרון למרן הרב עובדיה יוסף זצוק''ל </title>
       <guid isPermaLink="false">482640</guid>
       <link>https://www.torahanytime.com/lectures/482640</link>
@@ -763,6 +763,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:22:43</itunes:duration>
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/482640/482640-tmqlv0.mp3" length="21811338" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Parshas Noach: Mitzvas Piryah V’rivyah</title>
+      <guid isPermaLink="false">482746</guid>
+      <link>https://www.torahanytime.com/lectures/482746</link>
+      <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Parshas Noach: Mitzvas Piryah V’rivyah</description>
+      <itunes:summary>Parshas Noach: Mitzvas Piryah V’rivyah</itunes:summary>
+      <itunes:subtitle>Parshas Noach: Mitzvas Piryah V’rivyah</itunes:subtitle>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:54:45</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/482746/482746-tmrf23.mp3" length="52555914" type="audio/mpeg"/>
     </item>
     <item>
       <title> מסר קצר לפרשת בראשית </title>
@@ -856,19 +869,6 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/480779/480779-tm36ok.mp3" length="24875658" type="audio/mpeg"/>
     </item>
     <item>
-      <title>הקשר בין יום כיפור לסוכות</title>
-      <guid isPermaLink="false">480656</guid>
-      <link>https://www.torahanytime.com/lectures/480656</link>
-      <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
-      <description>הקשר בין יום כיפור לסוכות</description>
-      <itunes:summary>הקשר בין יום כיפור לסוכות</itunes:summary>
-      <itunes:subtitle>הקשר בין יום כיפור לסוכות</itunes:subtitle>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:07:29</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/480656/480656-tm1543.mp3" length="7191306" type="audio/mpeg"/>
-    </item>
-    <item>
       <title>  ולקחתם לכם - דיני לקיחה תמה בד' מינים (בקהילת בני תורה הר נוף)</title>
       <guid isPermaLink="false">480653</guid>
       <link>https://www.torahanytime.com/lectures/480653</link>
@@ -880,6 +880,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:53:25</itunes:duration>
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/480653/480653-tm0w84.mp3" length="51286794" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>הקשר בין יום כיפור לסוכות</title>
+      <guid isPermaLink="false">480656</guid>
+      <link>https://www.torahanytime.com/lectures/480656</link>
+      <pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
+      <description>הקשר בין יום כיפור לסוכות</description>
+      <itunes:summary>הקשר בין יום כיפור לסוכות</itunes:summary>
+      <itunes:subtitle>הקשר בין יום כיפור לסוכות</itunes:subtitle>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:07:29</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/480656/480656-tm1543.mp3" length="7191306" type="audio/mpeg"/>
     </item>
     <item>
       <title> P'sulim in Dalem Minim (@ Kollel Tiferes Pinchas Aharon)</title>
@@ -895,19 +908,6 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/480361/480361-tlvp6y.mp3" length="34974090" type="audio/mpeg"/>
     </item>
     <item>
-      <title>הימים שבין יום כיפור לסוכות</title>
-      <guid isPermaLink="false">479743</guid>
-      <link>https://www.torahanytime.com/lectures/479743</link>
-      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-      <description>הימים שבין יום כיפור לסוכות</description>
-      <itunes:summary>הימים שבין יום כיפור לסוכות</itunes:summary>
-      <itunes:subtitle>הימים שבין יום כיפור לסוכות</itunes:subtitle>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:09:48</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/479743/479743-tlqigl.mp3" length="9414666" type="audio/mpeg"/>
-    </item>
-    <item>
       <title>  שיעור בישיבת אור אלחנן בעניין הידור וטרחה במצוות </title>
       <guid isPermaLink="false">479745</guid>
       <link>https://www.torahanytime.com/lectures/479745</link>
@@ -919,6 +919,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>01:00:49</itunes:duration>
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/479745/479745-tlqji7.mp3" length="58387338" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>הימים שבין יום כיפור לסוכות</title>
+      <guid isPermaLink="false">479743</guid>
+      <link>https://www.torahanytime.com/lectures/479743</link>
+      <pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
+      <description>הימים שבין יום כיפור לסוכות</description>
+      <itunes:summary>הימים שבין יום כיפור לסוכות</itunes:summary>
+      <itunes:subtitle>הימים שבין יום כיפור לסוכות</itunes:subtitle>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:09:48</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/479743/479743-tlqigl.mp3" length="9414666" type="audio/mpeg"/>
     </item>
     <item>
       <title>The Mitzvah of Eating on Erev Yom Kippur</title>
@@ -1051,19 +1064,6 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/477182/477182-tl2588.mp3" length="48916746" type="audio/mpeg"/>
     </item>
     <item>
-      <title>Rosh Hashana on Shabbos</title>
-      <guid isPermaLink="false">476820</guid>
-      <link>https://www.torahanytime.com/lectures/476820</link>
-      <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
-      <description>Rosh Hashana on Shabbos</description>
-      <itunes:summary>Rosh Hashana on Shabbos</itunes:summary>
-      <itunes:subtitle>Rosh Hashana on Shabbos</itunes:subtitle>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:49:40</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/476820/476820-tkzu3s.mp3" length="47674890" type="audio/mpeg"/>
-    </item>
-    <item>
       <title>  ראש השנה שחל להיות בשבת </title>
       <guid isPermaLink="false">476969</guid>
       <link>https://www.torahanytime.com/lectures/476969</link>
@@ -1075,6 +1075,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:57:03</itunes:duration>
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/476969/476969-tl0im5.mp3" length="54773130" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Rosh Hashana on Shabbos</title>
+      <guid isPermaLink="false">476820</guid>
+      <link>https://www.torahanytime.com/lectures/476820</link>
+      <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
+      <description>Rosh Hashana on Shabbos</description>
+      <itunes:summary>Rosh Hashana on Shabbos</itunes:summary>
+      <itunes:subtitle>Rosh Hashana on Shabbos</itunes:subtitle>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:49:40</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/476820/476820-tkzu3s.mp3" length="47674890" type="audio/mpeg"/>
     </item>
     <item>
       <title> כליו של פוסק הלכה בעידן של מהפכה מדעית-טכנולוגית מתמדת (במכון לחקר הרפואה ע&quot;פ התורה ע&quot;ש ד&quot;ר פלק שלזינגר)</title>
@@ -1246,19 +1259,6 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/470998/470998-tk8oaz.mp3" length="53170314" type="audio/mpeg"/>
     </item>
     <item>
-      <title>Does Teshuva Exempt from Beis Din's Punishments</title>
-      <guid isPermaLink="false">470681</guid>
-      <link>https://www.torahanytime.com/lectures/470681</link>
-      <pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
-      <description>Does Teshuva Exempt from Beis Din's Punishments</description>
-      <itunes:summary>Does Teshuva Exempt from Beis Din's Punishments</itunes:summary>
-      <itunes:subtitle>Does Teshuva Exempt from Beis Din's Punishments</itunes:subtitle>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:35:25</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/470681/470681-tk49m0.mp3" length="33993354" type="audio/mpeg"/>
-    </item>
-    <item>
       <title>Hakdama to Stam Yeinam (@ Kollel Nota Besochenu)</title>
       <guid isPermaLink="false">470614</guid>
       <link>https://www.torahanytime.com/lectures/470614</link>
@@ -1270,6 +1270,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:52:07</itunes:duration>
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/470614/470614-tk44mc.mp3" length="50036781" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Does Teshuva Exempt from Beis Din's Punishments</title>
+      <guid isPermaLink="false">470681</guid>
+      <link>https://www.torahanytime.com/lectures/470681</link>
+      <pubDate>Fri, 21 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Does Teshuva Exempt from Beis Din's Punishments</description>
+      <itunes:summary>Does Teshuva Exempt from Beis Din's Punishments</itunes:summary>
+      <itunes:subtitle>Does Teshuva Exempt from Beis Din's Punishments</itunes:subtitle>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:35:25</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/470681/470681-tk49m0.mp3" length="33993354" type="audio/mpeg"/>
     </item>
     <item>
       <title>  שיעור מיוחד לרגל מלאת 100 שנה לפטירת האור שמח זצ&quot;ל</title>
@@ -1454,19 +1467,6 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/464349/464349-tiiylx.mp3" length="22457994" type="audio/mpeg"/>
     </item>
     <item>
-      <title>Agudah Shiur: The Aveilus of Tisha B'av</title>
-      <guid isPermaLink="false">463946</guid>
-      <link>https://www.torahanytime.com/lectures/463946</link>
-      <pubDate>Sun, 19 Jul 2026 00:00:00 +0000</pubDate>
-      <description>Agudah Shiur: The Aveilus of Tisha B'av</description>
-      <itunes:summary>Agudah Shiur: The Aveilus of Tisha B'av</itunes:summary>
-      <itunes:subtitle>Agudah Shiur: The Aveilus of Tisha B'av</itunes:subtitle>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:33:37</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/463946/463946-tifxo5.mp3" length="32275338" type="audio/mpeg"/>
-    </item>
-    <item>
       <title>Shiur @ Congregation Bnai Yeshurun Teaneck: Halachos of One who is Sick on Tisha B'Av</title>
       <guid isPermaLink="false">463948</guid>
       <link>https://www.torahanytime.com/lectures/463948</link>
@@ -1480,17 +1480,17 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/463948/463948-tify1z.mp3" length="41000586" type="audio/mpeg"/>
     </item>
     <item>
-      <title>Special Night of Inspiration in Queens</title>
-      <guid isPermaLink="false">463671</guid>
-      <link>https://www.torahanytime.com/lectures/463671</link>
-      <pubDate>Thu, 16 Jul 2026 00:00:00 +0000</pubDate>
-      <description>Special Night of Inspiration in Queens</description>
-      <itunes:summary>Special Night of Inspiration in Queens</itunes:summary>
-      <itunes:subtitle>Special Night of Inspiration in Queens</itunes:subtitle>
+      <title>Agudah Shiur: The Aveilus of Tisha B'av</title>
+      <guid isPermaLink="false">463946</guid>
+      <link>https://www.torahanytime.com/lectures/463946</link>
+      <pubDate>Sun, 19 Jul 2026 00:00:00 +0000</pubDate>
+      <description>Agudah Shiur: The Aveilus of Tisha B'av</description>
+      <itunes:summary>Agudah Shiur: The Aveilus of Tisha B'av</itunes:summary>
+      <itunes:subtitle>Agudah Shiur: The Aveilus of Tisha B'av</itunes:subtitle>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:43:49</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/463671/463671-tifnd4.mp3" length="42061194" type="audio/mpeg"/>
+      <itunes:duration>00:33:37</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/463946/463946-tifxo5.mp3" length="32275338" type="audio/mpeg"/>
     </item>
     <item>
       <title>Does a Dreamt Prayer Count?</title>
@@ -1506,17 +1506,17 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/463329/463329-tia9he.mp3" length="28645002" type="audio/mpeg"/>
     </item>
     <item>
-      <title>Drasha on the Three Weeks  (@ Congregation Shomrei Emunah Baltimore)</title>
-      <guid isPermaLink="false">462448</guid>
-      <link>https://www.torahanytime.com/lectures/462448</link>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate>
-      <description>Drasha on the Three Weeks  (@ Congregation Shomrei Emunah Baltimore)</description>
-      <itunes:summary>Drasha on the Three Weeks  (@ Congregation Shomrei Emunah Baltimore)</itunes:summary>
-      <itunes:subtitle>Drasha on the Three Weeks  (@ Congregation Shomrei Emunah Baltimore)</itunes:subtitle>
+      <title>Special Night of Inspiration in Queens</title>
+      <guid isPermaLink="false">463671</guid>
+      <link>https://www.torahanytime.com/lectures/463671</link>
+      <pubDate>Thu, 16 Jul 2026 00:00:00 +0000</pubDate>
+      <description>Special Night of Inspiration in Queens</description>
+      <itunes:summary>Special Night of Inspiration in Queens</itunes:summary>
+      <itunes:subtitle>Special Night of Inspiration in Queens</itunes:subtitle>
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:39:24</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/462448/462448-ti45c4.mp3" length="37828362" type="audio/mpeg"/>
+      <itunes:duration>00:43:49</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/463671/463671-tifnd4.mp3" length="42061194" type="audio/mpeg"/>
     </item>
     <item>
       <title>Coffee &amp; Shower Before Shachris</title>
@@ -1530,6 +1530,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:29:36</itunes:duration>
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/462513/462513-ti4m2z.mp3" length="28417290" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Drasha on the Three Weeks  (@ Congregation Shomrei Emunah Baltimore)</title>
+      <guid isPermaLink="false">462448</guid>
+      <link>https://www.torahanytime.com/lectures/462448</link>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 +0000</pubDate>
+      <description>Drasha on the Three Weeks  (@ Congregation Shomrei Emunah Baltimore)</description>
+      <itunes:summary>Drasha on the Three Weeks  (@ Congregation Shomrei Emunah Baltimore)</itunes:summary>
+      <itunes:subtitle>Drasha on the Three Weeks  (@ Congregation Shomrei Emunah Baltimore)</itunes:subtitle>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:39:24</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/462448/462448-ti45c4.mp3" length="37828362" type="audio/mpeg"/>
     </item>
     <item>
       <title>מהות מצוות אבילות</title>
@@ -4964,19 +4977,6 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/395406/395406-t2u9i5.mp3" length="35430675" type="audio/mpeg"/>
     </item>
     <item>
-      <title>You Can Be Holding In Shas &amp; Poskim</title>
-      <guid isPermaLink="false">396467</guid>
-      <link>https://www.torahanytime.com/lectures/396467</link>
-      <pubDate>Thu, 18 Sep 2025 00:00:00 +0000</pubDate>
-      <description>You Can Be Holding In Shas &amp; Poskim</description>
-      <itunes:summary>You Can Be Holding In Shas &amp; Poskim</itunes:summary>
-      <itunes:subtitle>You Can Be Holding In Shas &amp; Poskim</itunes:subtitle>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:04:41</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/396467/396467-t35nky.mp3" length="4492939" type="audio/mpeg"/>
-    </item>
-    <item>
       <title>Eating Before Hearing Shofar</title>
       <guid isPermaLink="false">395126</guid>
       <link>https://www.torahanytime.com/lectures/395126</link>
@@ -4988,6 +4988,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:56:45</itunes:duration>
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/395126/395126-t2stvd.mp3" length="54480147" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>You Can Be Holding In Shas &amp; Poskim</title>
+      <guid isPermaLink="false">396467</guid>
+      <link>https://www.torahanytime.com/lectures/396467</link>
+      <pubDate>Thu, 18 Sep 2025 00:00:00 +0000</pubDate>
+      <description>You Can Be Holding In Shas &amp; Poskim</description>
+      <itunes:summary>You Can Be Holding In Shas &amp; Poskim</itunes:summary>
+      <itunes:subtitle>You Can Be Holding In Shas &amp; Poskim</itunes:subtitle>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:04:41</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/396467/396467-t35nky.mp3" length="4492939" type="audio/mpeg"/>
     </item>
     <item>
       <title>בדיני עבירות שבין אדם לחבירו</title>
