@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T07:43:13Z",
+ "generated_at": "2026-11-30T07:44:39Z",
  "total": {
   "count": 15325,
   "seconds": 24699720,
@@ -11,12 +11,12 @@
   }
  },
  "transcribed": {
-  "count": 613,
-  "seconds": 462300,
+  "count": 679,
+  "seconds": 525300,
   "by_lang": {
    "en": {
-    "count": 613,
-    "seconds": 462300
+    "count": 679,
+    "seconds": 525300
    }
   }
  },
@@ -47,7 +47,11 @@
   },
   {
    "date": "2026-11-29",
-   "count": 12
+   "count": 48
+  },
+  {
+   "date": "2026-11-30",
+   "count": 30
   }
  ]
 }
