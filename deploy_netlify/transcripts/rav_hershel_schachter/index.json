@@ -1546,5 +1546,68 @@
   "duration_s": "2100",
   "normalized": false,
   "audio": "https://download.yutorah.org/2026/201682/1172696/kesuvos-shiur-73--haachas-ahuvah-v%27haachat-senuah-geder-of-a-niddah-nesiim-and-kusim-losing-kedushas-yisroel29a-30a.mp3"
+ },
+ {
+  "id": "1172550",
+  "title": "Kesuvos Shiur #72 - Asher Lo Ivnah Es Beis Achiv, Issur Biyah, IssurLav, Issur Ishus (29a)",
+  "date": "2026-04-14",
+  "language": "en",
+  "duration_s": "1260",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1172550/kesuvos-shiur-72--asher-lo-ivnah-es-beis-achiv-issur-biyah-issur-lav-issur-ishus-29a.mp3"
+ },
+ {
+  "id": "1172566",
+  "title": "Chagiga Shiur#2 YCQ",
+  "date": "2026-04-14",
+  "language": "en",
+  "duration_s": "2160",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/959/1172566/chagiga-shiur2ycq.mp3"
+ },
+ {
+  "id": "1172568",
+  "title": "Mishnah Berura Hilchos Birchos HaShachar 25 - Siman 123:1-124:8",
+  "date": "2026-04-14",
+  "language": "en",
+  "duration_s": "2220",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1172568/mishnah-berurahilchos-birchos-hashachar-25---siman-1231-1248.mp3"
+ },
+ {
+  "id": "1172303",
+  "title": "Mishnah Berura Hilchos Birchos HaShachar 24 - Siman 117:1-122:3",
+  "date": "2026-04-13",
+  "language": "en",
+  "duration_s": "1740",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1172303/mishnah-berurahilchos-birchos-hashachar-24---siman-1171-1223.mp3"
+ },
+ {
+  "id": "1172336",
+  "title": "Kesuvos Shiur #71 - Shnei Shvilin, Makin Ve'Onshin Shelo Min HaDin,Spelling of Petzuah Daka (27a, 29a)",
+  "date": "2026-04-13",
+  "language": "en",
+  "duration_s": "2280",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1172336/kesuvos-shiur-71--shnei-shvilin-makin-ve%27onshin-shelo-min-hadin-spelling-of-petzuah-daka-27a-29a.mp3"
+ },
+ {
+  "id": "1171540",
+  "title": "Inyanei Pesach 5786 #4",
+  "date": "2026-03-31",
+  "language": "en",
+  "duration_s": "1980",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1171540/inyanei-pesach5786-4.mp3"
+ },
+ {
+  "id": "1171420",
+  "title": "Mishnah Berura Hilchos Birchos HaShachar 23 - Siman 110:4-116:1",
+  "date": "2026-03-30",
+  "language": "en",
+  "duration_s": "2280",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1171420/mishnah-berurahilchos-birchos-hashachar-23---siman-1104-1161.mp3"
  }
 ]
