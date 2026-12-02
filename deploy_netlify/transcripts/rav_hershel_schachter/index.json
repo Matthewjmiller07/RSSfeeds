@@ -1636,5 +1636,41 @@
   "duration_s": "2340",
   "normalized": false,
   "audio": "https://download.yutorah.org/2026/201682/1170882/mishnah-berurahilchos-birchos-hashachar-21---siman-1012-1074.mp3"
+ },
+ {
+  "id": "1170922",
+  "title": "Inyanei Pesach 5786 #1",
+  "date": "2026-03-26",
+  "language": "en",
+  "duration_s": "720",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1170922/inyanei-pesach5786-1.mp3"
+ },
+ {
+  "id": "1170923",
+  "title": "Inyanei Pesach 5786 #2",
+  "date": "2026-03-26",
+  "language": "en",
+  "duration_s": "1560",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1170923/inyanei-pesach5786-2.mp3"
+ },
+ {
+  "id": "1170933",
+  "title": "Katz Kollel Beitzah 5786 Bechina #3: Daf 21a-30b",
+  "date": "2026-03-26",
+  "language": "en",
+  "duration_s": "None",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/47660/1170933/katz-kollelbeitzah-5786-bechina-3-daf-21a-30b.pdf"
+ },
+ {
+  "id": "1170784",
+  "title": "Mishnah Berura Hilchos Birchos HaShachar 20 - Siman 97:1-101:1",
+  "date": "2026-03-25",
+  "language": "en",
+  "duration_s": "2520",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1170784/mishnah-berurahilchos-birchos-hashachar-20---siman-971-1011.mp3"
  }
 ]
