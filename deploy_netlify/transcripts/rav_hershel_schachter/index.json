@@ -1672,5 +1672,59 @@
   "duration_s": "2520",
   "normalized": false,
   "audio": "https://download.yutorah.org/2026/201682/1170784/mishnah-berurahilchos-birchos-hashachar-20---siman-971-1011.mp3"
+ },
+ {
+  "id": "1170794",
+  "title": "Kesuvos Shiur #70 - Kedushas Ha’Aretz, Chidush Ha’Smicha, Shnei Shvilim(26b-27a)",
+  "date": "2026-03-25",
+  "language": "en",
+  "duration_s": "2100",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1170794/kesuvos-shiur-70--kedushas-ha%E2%80%99aretz-chidush-ha%E2%80%99smicha-shnei-shvilim-26b-27a.mp3"
+ },
+ {
+  "id": "1170809",
+  "title": "Pesach 2026 YCQ",
+  "date": "2026-03-25",
+  "language": "en",
+  "duration_s": "2340",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/959/1170809/pesach-2026ycq.mp3"
+ },
+ {
+  "id": "1156828",
+  "title": "Inayanei Chanukah 5786",
+  "date": "2025-1203T",
+  "language": "en",
+  "duration_s": "3420",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1156828/inayanei-chanukah5786.mp3"
+ },
+ {
+  "id": "1159053",
+  "title": "Inyanei Chanukah 5786 #3",
+  "date": "2025-12-22",
+  "language": "en",
+  "duration_s": "2820",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1159053/inyanei-chanukah-5786-3-.mp3"
+ },
+ {
+  "id": "1158548",
+  "title": "Inyanei Chanukah 5786 #2",
+  "date": "2025-12-17",
+  "language": "en",
+  "duration_s": "2520",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1158548/inyanei-chanukah5786-2.mp3"
+ },
+ {
+  "id": "1158385",
+  "title": "The Rav on Chanukah #3",
+  "date": "2025-12-16",
+  "language": "en",
+  "duration_s": "3060",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/213696/1158385/the-rav-onchanukah-3.mp3"
  }
 ]
