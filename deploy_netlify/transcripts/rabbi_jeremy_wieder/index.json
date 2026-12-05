@@ -6453,6 +6453,24 @@
   "audio": "https://download.yutorah.org/2021/30160/1015953/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
  },
  {
+  "id": "1015968",
+  "title": "Bava Batra10-13-21 HaShutefin - Chezkat Mamon #2",
+  "date": "2021-11-03",
+  "language": "en",
+  "duration_s": "1380",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1015968/bava-batra-10-1321-hashutefin---chezkat-mamon2.mp3"
+ },
+ {
+  "id": "1015969",
+  "title": "Bava Batra10-14-21 Bekiyut 8a-9a",
+  "date": "2021-11-03",
+  "language": "en",
+  "duration_s": "3180",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1015969/bava-batra-10-1421-bekiyut-8a-9a.mp3"
+ },
+ {
   "id": "1015970",
   "title": "Bava Batra10-18-21 HaShutefin - Kinyan Devarim #1",
   "date": "2021-11-03",
@@ -6460,6 +6478,60 @@
   "duration_s": "1140",
   "normalized": false,
   "audio": "https://download.yutorah.org/2021/195669/1015970/bava-batra-10-1821-hashutefin---kinyan-devarim-1.mp3"
+ },
+ {
+  "id": "1015971",
+  "title": "Bava Batra10-19-21 HaShutefin - Kinyan Devarim #2",
+  "date": "2021-11-03",
+  "language": "en",
+  "duration_s": "1260",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1015971/bava-batra-10-1921-hashutefin---kinyan-devarim2.mp3"
+ },
+ {
+  "id": "1015972",
+  "title": "Bava Batra10-20-21 HaShutefin - Kinyan Devarim #3",
+  "date": "2021-11-03",
+  "language": "en",
+  "duration_s": "1320",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1015972/bava-batra-10-2021-hashutefin---kinyan-devarim3.mp3"
+ },
+ {
+  "id": "1015973",
+  "title": "Sichah - Sinof Sodom",
+  "date": "2021-11-03",
+  "language": "en",
+  "duration_s": "840",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1015973/sichah---sin-ofsodom.mp3"
+ },
+ {
+  "id": "1015974",
+  "title": "Bava Batra10-21-21 Bekiyut 9a-10a",
+  "date": "2021-11-03",
+  "language": "en",
+  "duration_s": "3240",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1015974/bava-batra-10-2121-bekiyut-9a-10a.mp3"
+ },
+ {
+  "id": "1015975",
+  "title": "Bava Batra10-24-21 Bekiyut 10a-10b",
+  "date": "2021-11-03",
+  "language": "en",
+  "duration_s": "780",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1015975/bava-batra-10-2421-bekiyut-10a-10b.mp3"
+ },
+ {
+  "id": "1015976",
+  "title": "Bava Batra10-25-21 HaShutefin - Kinyan Devarim #4",
+  "date": "2021-11-03",
+  "language": "en",
+  "duration_s": "1380",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1015976/bava-batra-10-2521-hashutefin---kinyan-devarim4.mp3"
  },
  {
   "id": "1015977",
@@ -6487,6 +6559,24 @@
   "duration_s": "540",
   "normalized": false,
   "audio": "https://download.yutorah.org/2021/195669/1015979/bava-batra-10-2721-bekiyut-10b-11a.mp3"
+ },
+ {
+  "id": "1012743",
+  "title": "Sichah Tzelem Elokim",
+  "date": "2021-1004T",
+  "language": "en",
+  "duration_s": "960",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1012743/sichah---tzelemelokim.mp3"
+ },
+ {
+  "id": "1014918",
+  "title": "KJ's Dr.William Major Memorial Advanced Shiur in Talmud with Rabbi Dr. JeremyWieder",
+  "date": "2021-10-25",
+  "language": "en",
+  "duration_s": "3300",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/30160/1014918/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
  },
  {
   "id": "998672",
