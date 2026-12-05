@@ -1,5 +1,14 @@
 [
  {
+  "id": "586",
+  "title": "Shiur 586 – Living Jewish in Dangerous Times: When Does Halacha Allow Us to Hide Our Kippah, Mezuzah and Menorah?",
+  "date": "2026-12-03",
+  "language": "en",
+  "duration_s": "6008",
+  "normalized": false,
+  "audio": "https://mcdn.podbean.com/mf/web/tj9yaeg7faq2wi59/Headlines_12-5-26.mp3"
+ },
+ {
   "id": "585",
   "title": "11/228/26 – Shiur 585 – Cutting Edge Chanukah Shailos",
   "date": "2026-11-27",
@@ -3040,5 +3049,59 @@
   "duration_s": "9647",
   "normalized": false,
   "audio": "https://mcdn.podbean.com/mf/web/4aupvu/headlines_11-30-19.mp3"
+ },
+ {
+  "id": "247",
+  "title": "Show 247 - \"Broken Engagements\" in Halachah, Hashkafah and Psychology.",
+  "date": "2019-11-22",
+  "language": "en",
+  "duration_s": "8881",
+  "normalized": false,
+  "audio": "https://mcdn.podbean.com/mf/web/dvmi3h/headlines_11-23-19.mp3"
+ },
+ {
+  "id": "246",
+  "title": "Show 246 - Beis Din - Do Toanim serve a Purpose?",
+  "date": "2019-11-15",
+  "language": "en",
+  "duration_s": "6144",
+  "normalized": false,
+  "audio": "https://mcdn.podbean.com/mf/web/cm6fax/headlines_11-16-19.mp3"
+ },
+ {
+  "id": "245",
+  "title": "Show 245 - Women's Hatzolah Ezras Noshim",
+  "date": "2019-11-08",
+  "language": "en",
+  "duration_s": "3940",
+  "normalized": false,
+  "audio": "https://mcdn.podbean.com/mf/web/es7qjn/headlines_11-9-19.mp3"
+ },
+ {
+  "id": "244",
+  "title": "Show 244 - Employment Law in Halacha",
+  "date": "2019-11-01",
+  "language": "en",
+  "duration_s": "5049",
+  "normalized": false,
+  "audio": "https://mcdn.podbean.com/mf/web/xysv95/headlines_11-2-19.mp3"
+ },
+ {
+  "id": "243",
+  "title": "Show 243 - Is Open Orthodoxy Orthodox",
+  "date": "2019-10-25",
+  "language": "en",
+  "duration_s": "5189",
+  "normalized": false,
+  "audio": "https://mcdn.podbean.com/mf/web/qn8txs/headlines_10-26-19.mp3"
+ },
+ {
+  "id": "242",
+  "title": "Show 242 - Sukkos Joy: Understanding Simchas Yom Tov",
+  "date": "2019-10-18",
+  "language": "en",
+  "duration_s": "4704",
+  "normalized": false,
+  "audio": "https://mcdn.podbean.com/mf/web/86ipqf/headlines_10-19-19.mp3"
  }
 ]
