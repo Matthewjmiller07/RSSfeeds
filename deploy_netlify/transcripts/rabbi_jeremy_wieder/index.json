@@ -6669,6 +6669,24 @@
   "audio": "https://download.yutorah.org/2021/30160/1012947/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
  },
  {
+  "id": "1012735",
+  "title": "Bava Batra 905-21 Bekiut 3a-3b",
+  "date": "2021-10-04",
+  "language": "en",
+  "duration_s": "960",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1012735/bava-batra-9-0521-bekiut-3a-3b.mp3"
+ },
+ {
+  "id": "1012737",
+  "title": "Bava Batra9-09-21 Bekiut 3b-4b",
+  "date": "2021-10-04",
+  "language": "en",
+  "duration_s": "720",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1012737/bava-batra-9-0921-bekiut-3b-4b.mp3"
+ },
+ {
   "id": "1012739",
   "title": "Bava Batra 912-21 Bekiut 4b-51",
   "date": "2021-10-04",
@@ -6712,6 +6730,141 @@
   "duration_s": "360",
   "normalized": false,
   "audio": "https://download.yutorah.org/2021/195669/1012745/bava-batra-10-0321-bekiut-6a-6b.mp3"
+ },
+ {
+  "id": "1011243",
+  "title": "Sichah Arvut",
+  "date": "2021-0905T",
+  "language": "en",
+  "duration_s": "840",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1011243/sichah--arvut.mp3"
+ },
+ {
+  "id": "1011244",
+  "title": "Sichah Delayed Gratification",
+  "date": "2021-0905T",
+  "language": "en",
+  "duration_s": "780",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1011244/sichah---delayedgratification.mp3"
+ },
+ {
+  "id": "1011683",
+  "title": "KJ's Dr.William Major Memorial Advanced Shiur in Talmud with Rabbi Dr. JeremyWieder",
+  "date": "2021-09-13",
+  "language": "en",
+  "duration_s": "120",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/30160/1011683/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "1011238",
+  "title": "Bava Batra 826-21 - Bekiyut 2a-2b",
+  "date": "2021-09-05",
+  "language": "en",
+  "duration_s": "3240",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1011238/bava-batra-8-2621---bekiyut-2a-2b.mp3"
+ },
+ {
+  "id": "1011239",
+  "title": "Bava Batra 831-21 - HaShutefin #2",
+  "date": "2021-09-05",
+  "language": "en",
+  "duration_s": "1320",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1011239/bava-batra-8-3121---hashutefin-2.mp3"
+ },
+ {
+  "id": "1011240",
+  "title": "Bava Batra 901-21 - HaShutefin #3",
+  "date": "2021-09-05",
+  "language": "en",
+  "duration_s": "2400",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1011240/bava-batra-9-0121---hashutefin-3.mp3"
+ },
+ {
+  "id": "1011241",
+  "title": "Bava Batra 902-21 - HaShutefin #4",
+  "date": "2021-09-05",
+  "language": "en",
+  "duration_s": "660",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1011241/bava-batra-9-0221---hashutefin-4.mp3"
+ },
+ {
+  "id": "1010221",
+  "title": "Bava Batra 8-25-21 - HaShutefin #1",
+  "date": "2021-08-26",
+  "language": "en",
+  "duration_s": "360",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/195669/1010221/bava-batra-8-2521---hashutefin-1.mp3"
+ },
+ {
+  "id": "1008342",
+  "title": "KJ's Dr.William Major Memorial Advanced Shiur in Talmud with Rabbi Dr. JeremyWieder",
+  "date": "2021-08-03",
+  "language": "en",
+  "duration_s": "3480",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/30160/1008342/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "1007770",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2021-07-26",
+  "language": "en",
+  "duration_s": "60",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/30160/1007770/-kj%27s-dr.william-major-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "1006724",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2021-07-15",
+  "language": "en",
+  "duration_s": "120",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/30160/1006724/-kj%27s-dr.william-major-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "1005779",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2021-07-06",
+  "language": "en",
+  "duration_s": "420",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/30160/1005779/-kj%27s-dr.william-major-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "1003953",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2021-06-15",
+  "language": "en",
+  "duration_s": "3420",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/30160/1003953/-kj%27s-dr.william-major-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "1003267",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2021-06-07",
+  "language": "en",
+  "duration_s": "None",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/30160/1003267/-kj%27s-dr.william-major-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "1002669",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2021-06-01",
+  "language": "en",
+  "duration_s": "60",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2021/30160/1002669/-kj%27s-dr.william-major-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
  },
  {
   "id": "998672",
