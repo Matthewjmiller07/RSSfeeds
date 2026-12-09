@@ -3508,5 +3508,32 @@
   "duration_s": "None",
   "normalized": false,
   "audio": "https://mcdn.podbean.com/mf/web/7g9t6i/headlines_12-1-18.mp3"
+ },
+ {
+  "id": "196",
+  "title": "- Shiur 196 - Bais Din Challenges Today",
+  "date": "2018-11-24",
+  "language": "en",
+  "duration_s": "None",
+  "normalized": false,
+  "audio": "https://mcdn.podbean.com/mf/web/vvedz3/headlines_11-24-18.mp3"
+ },
+ {
+  "id": "195",
+  "title": "- Shiur 195 - Vaccinations Week 2",
+  "date": "2018-11-17",
+  "language": "en",
+  "duration_s": "None",
+  "normalized": false,
+  "audio": "https://mcdn.podbean.com/mf/web/ipcvvj/headlines_11-17-18.mp3"
+ },
+ {
+  "id": "194",
+  "title": "- Shiur 194 - Vaccinations",
+  "date": "2018-11-10",
+  "language": "en",
+  "duration_s": "None",
+  "normalized": false,
+  "audio": "https://mcdn.podbean.com/mf/web/9ggw3t/headlines_11-10-18.mp3"
  }
 ]
