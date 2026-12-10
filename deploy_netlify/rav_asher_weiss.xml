@@ -1022,7 +1022,7 @@
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:25:55</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/480779/480779-tm36ok.mp3" length="0" type="audio/mpeg"/>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/480779/480779-tm36ok.mp3" length="24875658" type="audio/mpeg"/>
     </item>
     <item>
       <title>  ולקחתם לכם - דיני לקיחה תמה בד' מינים (בקהילת בני תורה הר נוף)</title>
@@ -5133,19 +5133,6 @@
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/395406/395406-t2u9i5.mp3" length="35430675" type="audio/mpeg"/>
     </item>
     <item>
-      <title>Eating Before Hearing Shofar</title>
-      <guid isPermaLink="false">395126</guid>
-      <link>https://www.torahanytime.com/lectures/395126</link>
-      <pubDate>Thu, 18 Sep 2025 00:00:00 +0000</pubDate>
-      <description>Eating Before Hearing Shofar</description>
-      <itunes:summary>Eating Before Hearing Shofar</itunes:summary>
-      <itunes:subtitle>Eating Before Hearing Shofar</itunes:subtitle>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>00:56:45</itunes:duration>
-      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/395126/395126-t2stvd.mp3" length="54480147" type="audio/mpeg"/>
-    </item>
-    <item>
       <title>You Can Be Holding In Shas &amp; Poskim</title>
       <guid isPermaLink="false">396467</guid>
       <link>https://www.torahanytime.com/lectures/396467</link>
@@ -5157,6 +5144,19 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:04:41</itunes:duration>
       <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/396467/396467-t35nky.mp3" length="4492939" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Eating Before Hearing Shofar</title>
+      <guid isPermaLink="false">395126</guid>
+      <link>https://www.torahanytime.com/lectures/395126</link>
+      <pubDate>Thu, 18 Sep 2025 00:00:00 +0000</pubDate>
+      <description>Eating Before Hearing Shofar</description>
+      <itunes:summary>Eating Before Hearing Shofar</itunes:summary>
+      <itunes:subtitle>Eating Before Hearing Shofar</itunes:subtitle>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>00:56:45</itunes:duration>
+      <enclosure url="https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/395126/395126-t2stvd.mp3" length="54480147" type="audio/mpeg"/>
     </item>
     <item>
       <title>בדיני עבירות שבין אדם לחבירו</title>
@@ -12293,7 +12293,7 @@
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:duration>00:34:54</itunes:duration>
-      <enclosure url="https://dl.torahanytime.com/mp3/183787--____02_02_2022__3bc132b5-5ba9-43c0-83b1-5995f099141d.mp4.mp3" length="15599075" type="audio/mpeg"/>
+      <enclosure url="https://dl.torahanytime.com/mp3/183787--____02_02_2022__3bc132b5-5ba9-43c0-83b1-5995f099141d.mp4.mp3" length="0" type="audio/mpeg"/>
     </item>
     <item>
       <title>Matanot La’Evyonim- Mishloach Manot - Simchat Purim</title>
