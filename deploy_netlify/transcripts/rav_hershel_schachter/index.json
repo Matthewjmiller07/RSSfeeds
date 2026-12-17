@@ -2061,6 +2061,15 @@
   "audio": "https://download.yutorah.org/2026/201682/1167043/mishnah-berurahilchos-birchos-hashachar-7---siman-581-595.mp3"
  },
  {
+  "id": "1167044",
+  "title": "Kesuvos Shiur #61 - Edus SheLo Bifanav, Eid Echad B'Makom Igun, TreiU'Trei (22a-22b)",
+  "date": "2026-02-25",
+  "language": "en",
+  "duration_s": "2340",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1167044/kesuvos-shiur-61--edus-shelo-bifanav-eid-echad-b%27makom-igun-trei-u%27trei-22a-22b.mp3"
+ },
+ {
   "id": "1167092",
   "title": "Kesuvos Shiur #62 (+Chazarah 1) - Amaslah, Cherev Harei Hu K'Chalal, EidEchad (22a-22b)",
   "date": "2026-02-25",
@@ -2068,6 +2077,24 @@
   "duration_s": "1800",
   "normalized": false,
   "audio": "https://download.yutorah.org/2026/201682/1167092/kesuvos-shiur-62chazarah-1---amaslah-cherev-harei-hu-k%27chalal-eid-echad-22a-22b.mp3"
+ },
+ {
+  "id": "1166984",
+  "title": "Purim 2026 YCQ",
+  "date": "2026-02-24",
+  "language": "en",
+  "duration_s": "1920",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/959/1166984/purim-2026-ycq.mp3"
+ },
+ {
+  "id": "1166793",
+  "title": "Kesuvos Shiur #60 - Shas Hadchak K'Bideved Dami, Shtar Harsha, TreiU'Trei (21a-22a)",
+  "date": "2026-02-23",
+  "language": "en",
+  "duration_s": "1920",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1166793/kesuvos-shiur-60--shas-hadchak-k%27bideved-dami-shtar-harsha-trei-u%27trei-21a-22a.mp3"
  },
  {
   "id": "1156828",
