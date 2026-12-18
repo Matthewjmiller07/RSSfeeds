@@ -1,5 +1,23 @@
 [
  {
+  "id": "500051",
+  "title": "מסר קצר לפרשת ויגש",
+  "date": "2026-12-18",
+  "language": "he",
+  "duration_s": "1152",
+  "normalized": true,
+  "audio": ""
+ },
+ {
+  "id": "499775",
+  "title": "הלכות נדה #29 מצוות טבילה",
+  "date": "2026-12-17",
+  "language": "yi",
+  "duration_s": "1385",
+  "normalized": false,
+  "audio": ""
+ },
+ {
   "id": "499372",
   "title": "פרשת ויגש: תפילת הדרך",
   "date": "2026-12-16",
@@ -87,7 +105,7 @@
   "language": "he",
   "duration_s": "3562",
   "normalized": true,
-  "audio": ""
+  "audio": "https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/496652/496652-tphqup.mp3"
  },
  {
   "id": "496793",
