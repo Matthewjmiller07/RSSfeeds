@@ -5254,5 +5254,41 @@
   "duration_s": "None",
   "normalized": false,
   "audio": "http://headlinesbook.podbean.com/mf/play/8qcwb6/1-10-15_HEADLINES.mp3"
+ },
+ {
+  "id": "4",
+  "title": "Ebola Virus: Can a Doctor Put Himself at Risk to Save Others?",
+  "date": "2015-01-03",
+  "language": "en",
+  "duration_s": "None",
+  "normalized": false,
+  "audio": "http://headlinesbook.podbean.com/mf/play/8bvm2y/1-03-15_HEADLINES.mp3"
+ },
+ {
+  "id": "3",
+  "title": "Hacking into Computers",
+  "date": "2014-12-27",
+  "language": "en",
+  "duration_s": "None",
+  "normalized": false,
+  "audio": "http://headlinesbook.podbean.com/mf/play/eis2q4/12-27-14_HEADLINES.mp3"
+ },
+ {
+  "id": "2",
+  "title": "Using Torture as Means of Interrogation",
+  "date": "2014-12-20",
+  "language": "en",
+  "duration_s": "None",
+  "normalized": false,
+  "audio": "http://headlinesbook.podbean.com/mf/play/e8qbna/12-20-14_HEADLINES.mp3"
+ },
+ {
+  "id": "1",
+  "title": "Discriminatory Racial Profiling",
+  "date": "2014-12-14",
+  "language": "en",
+  "duration_s": "None",
+  "normalized": false,
+  "audio": "http://headlinesbook.podbean.com/mf/play/cgbxhn/12-14-14_HEADLINES.mp3"
  }
 ]
