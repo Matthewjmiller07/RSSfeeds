@@ -2385,6 +2385,15 @@
   "audio": "https://download.yutorah.org/2026/47660/1164392/katz-kollelbeitzah-23a-%D7%9E%D7%A2%D7%A9%D7%A8-%D7%91%D7%94%D7%9E%D7%94.mp3"
  },
  {
+  "id": "1164167",
+  "title": "Kesuvos Shiur #48 - Misader Gittin, Keivan SheHigid Shuv Aino ChozerU'Maggid, Palginan Diburah, Autopsies (18b-19a)",
+  "date": "2026-02-03",
+  "language": "en",
+  "duration_s": "1500",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1164167/kesuvos-shiur-48--misader-gittin-keivan-shehigid-shuv-aino-chozer-u%27maggid-palginan-diburah-autopsies-18b19a.mp3"
+ },
+ {
   "id": "1164170",
   "title": "Mishnah Berura Hilchos Tefillin 13 - Siman 32:51-33:5",
   "date": "2026-02-03",
@@ -2401,6 +2410,114 @@
   "duration_s": "2940",
   "normalized": false,
   "audio": "https://download.yutorah.org/2026/213696/1164209/the-rav-on-thesiddur-1.mp3"
+ },
+ {
+  "id": "1164245",
+  "title": "Kesuvos Shiur #49 - Migo, Kiyum HaShtar, Mesiras Modah, Tnai KodemL'Maaseh (19a-19b)",
+  "date": "2026-02-03",
+  "language": "en",
+  "duration_s": "1140",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1164245/kesuvos-shiur-49--migo-kiyum-hashtar-mesiras-modah-tnai-kodem-l%27maaseh-19a-19b.mp3"
+ },
+ {
+  "id": "1164294",
+  "title": "Megillah Shiur#70 YCQ",
+  "date": "2026-02-03",
+  "language": "en",
+  "duration_s": "2220",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/959/1164294/megillah-shiur70ycq.mp3"
+ },
+ {
+  "id": "1164057",
+  "title": "Mishnah Berura Hilchos Tefillin 12 - Siman 32:42-50",
+  "date": "2026-02-02",
+  "language": "en",
+  "duration_s": "1980",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1164057/mishnah-berurahilchos-tefillin-12---siman-3242-50.mp3"
+ },
+ {
+  "id": "1163957",
+  "title": "Mishnah Berura Hilchos Tefillin 11 - Siman 32:36-42",
+  "date": "2026-02-01",
+  "language": "en",
+  "duration_s": "2700",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1163957/mishnah-berurahilchos-tefillin-11---siman-3236-42.mp3"
+ },
+ {
+  "id": "1163988",
+  "title": "Kesuvos Shiur #47 - Middos SheTorah Nidreshes BaHem, Modeh b'Miktzas,Migo, Safek Goy (18a-18b)",
+  "date": "2026-02-01",
+  "language": "en",
+  "duration_s": "1920",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1163988/kesuvos-shiur-47---middos-shetorah-nidreshes-bahem-modeh-b%27miktzas-migo-safek-goy-18a-18b.mp3"
+ },
+ {
+  "id": "1163693",
+  "title": "Kesuvos Shiur #46 - Zecher L'Nes, Addition of Kitvei HaKodesh, ShevuasModeh B'Mikstas (18b)",
+  "date": "2026-01-29",
+  "language": "en",
+  "duration_s": "1860",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1163693/kesuvos-shiur-46--zecher-l%27nes-addition-of-kitvei-hakodesh-shevuas-modeh-b%27mikstas-18b.mp3"
+ },
+ {
+  "id": "1163558",
+  "title": "Kesuvos Shiur #45 - Kavod HaBrios, Simchas Chassan, Chezkas HaBatim,Migo (17b)",
+  "date": "2026-01-28",
+  "language": "en",
+  "duration_s": "2280",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1163558/kesuvos-shiur-45--kavod-habrios-simchas-chassan-chezkas-habatim-migo-17b.mp3"
+ },
+ {
+  "id": "1163414",
+  "title": "Kesuvos Shiur #44 - Migo, Lying, Kavod Habriyos (15b)",
+  "date": "2026-01-27",
+  "language": "en",
+  "duration_s": "2220",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1163414/kesuvos-shiur-44--migo-lying-kavod-habriyos-15b.mp3"
+ },
+ {
+  "id": "1163416",
+  "title": "Megillah Shiur#69 YCQ",
+  "date": "2026-01-27",
+  "language": "en",
+  "duration_s": "2340",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/959/1163416/megillah-shiur69ycq.mp3"
+ },
+ {
+  "id": "1163197",
+  "title": "Kesuvos Shiur #43 - Shibud HaGuf, Shibud Nichasim, Milveh HaKesuvaB'Torah, Lo Seva’aru Eish (15b)",
+  "date": "2026-01-26",
+  "language": "en",
+  "duration_s": "2340",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1163197/kesuvos-shiur-43--shibud-haguf-shibud-nichasim-milveh-hakesuva-b%27torah-lo-seva%E2%80%99aru-eish-15b.mp3"
+ },
+ {
+  "id": "1162997",
+  "title": "Kesuvos Shiur #42 - Parshas Beshalach, Hallel, Eidus of Shtar, Krovim(28a-28b)",
+  "date": "2026-01-25",
+  "language": "en",
+  "duration_s": "1920",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1162997/kesuvos-shiur-42--parshas-beshalach-hallel-eidus-of-shtar-krovim-28a-28b.mp3"
+ },
+ {
+  "id": "1162661",
+  "title": "Mishnah Berura Hilchos Tefillin 10 - Siman 32:29-36",
+  "date": "2026-01-22",
+  "language": "en",
+  "duration_s": "2040",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2026/201682/1162661/mishnah-berurahilchos-tefillin-10---siman-3229-36.mp3"
  },
  {
   "id": "1156828",
