@@ -8667,6 +8667,15 @@
   "audio": "https://download.yutorah.org/2017/30160/890333/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
  },
  {
+  "id": "890381",
+  "title": "Sukkah Bekiut #7 - 35a-36b",
+  "date": "2017-12-05",
+  "language": "en",
+  "duration_s": "3540",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2017/45853/890381/sukkah-bekiut-7--35a-36b.mp3"
+ },
+ {
   "id": "890382",
   "title": "Sukkah Bekiut #8 - 36b-37b",
   "date": "2017-12-05",
@@ -8674,6 +8683,24 @@
   "duration_s": "360",
   "normalized": false,
   "audio": "https://download.yutorah.org/2017/45853/890382/sukkah-bekiut-8--36b-37b.mp3"
+ },
+ {
+  "id": "890383",
+  "title": "Sukkah Shiur #33 - The Yerushalmi onHulia",
+  "date": "2017-12-05",
+  "language": "en",
+  "duration_s": "1020",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2017/45853/890383/sukkah-shiur-33--the-yerushalmi-onhulia.mp3"
+ },
+ {
+  "id": "890384",
+  "title": "Sukkah Shiur #34 - The Yerushalmi on Hulia (Part2)",
+  "date": "2017-12-05",
+  "language": "en",
+  "duration_s": "960",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2017/45853/890384/sukkah-shiur-34--the-yerushalmi-on-hulia-part2.mp3"
  },
  {
   "id": "890396",
@@ -8712,6 +8739,15 @@
   "audio": "https://download.yutorah.org/2017/45853/890400/sukkah-shiur-38--peshutei-klei-eitz-part-2.mp3"
  },
  {
+  "id": "889550",
+  "title": "Parasha - Noah - Three Thoughts",
+  "date": "2017-1125T",
+  "language": "en",
+  "duration_s": "600",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2017/45853/889550/parasha---noah--three-thoughts.mp3"
+ },
+ {
   "id": "887661",
   "title": "Sodom(y) and the Curse of Materialism",
   "date": "2017-1101T",
@@ -8719,6 +8755,96 @@
   "duration_s": "1440",
   "normalized": false,
   "audio": "https://download.yutorah.org/2017/34125/887661/sodomy-and-thecurse-of-materialism.mp3"
+ },
+ {
+  "id": "890026",
+  "title": "R. J.Wieder Vayishlach Whoever Says Reuven Sinned- 11-30-17",
+  "date": "2017-11-30",
+  "language": "en",
+  "duration_s": "2640",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2017/1129/890026/r.-j.-wiedervayishlach-whoever-says-reuven-sinned--11-3017.mp3"
+ },
+ {
+  "id": "889653",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2017-11-27",
+  "language": "en",
+  "duration_s": "None",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2017/30160/889653/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "889561",
+  "title": "Sukkah Shiur #25 - HutzinYordin",
+  "date": "2017-11-26",
+  "language": "en",
+  "duration_s": "1020",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2017/45853/889561/sukkah-shiur-25--hutzin-yordin.mp3"
+ },
+ {
+  "id": "889562",
+  "title": "Sukkah Shiur #26 - Hutzin Yordin (Part2)",
+  "date": "2017-11-26",
+  "language": "en",
+  "duration_s": "1080",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2017/45853/889562/sukkah-shiur-26--hutzin-yordin-part-2.mp3"
+ },
+ {
+  "id": "889563",
+  "title": "Sukkah Shiur #27 - HutzinYordin (Part 3), Itzteba",
+  "date": "2017-11-26",
+  "language": "en",
+  "duration_s": "900",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2017/45853/889563/sukkah-shiur-27--hutzin-yordin-part-3itzteba.mp3"
+ },
+ {
+  "id": "889564",
+  "title": "Sukkah Shiur #28 - Itzteba (Part2)",
+  "date": "2017-11-26",
+  "language": "en",
+  "duration_s": "1440",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2017/45853/889564/sukkah-shiur-28--itzteba-part-2.mp3"
+ },
+ {
+  "id": "889565",
+  "title": "Sukkah Shiur #29 - Dofen Akumah",
+  "date": "2017-11-26",
+  "language": "en",
+  "duration_s": "660",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2017/45853/889565/sukkah-shiur-29--dofen-akumah.mp3"
+ },
+ {
+  "id": "889566",
+  "title": "Sukkah Shiur #30 - Dofen Akumah (Part2)",
+  "date": "2017-11-26",
+  "language": "en",
+  "duration_s": "1560",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2017/45853/889566/sukkah-shiur-30--dofen-akumah-part-2.mp3"
+ },
+ {
+  "id": "889567",
+  "title": "Sukkah Shiur #31 - Lavud BeMechitzah",
+  "date": "2017-11-26",
+  "language": "en",
+  "duration_s": "120",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2017/45853/889567/sukkah-shiur-31--lavud-bemechitzah.mp3"
+ },
+ {
+  "id": "889568",
+  "title": "Sukkah Shiur #32 - Kundeisin",
+  "date": "2017-11-26",
+  "language": "en",
+  "duration_s": "3300",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2017/45853/889568/sukkah-shiur-32--kundeisin.mp3"
  },
  {
   "id": "887532",
