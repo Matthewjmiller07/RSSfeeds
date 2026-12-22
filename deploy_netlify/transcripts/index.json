@@ -1,5 +1,14 @@
 [
  {
+  "id": "500793",
+  "title": "פרשת ויחי: האם סומא חייב בכל המצוות",
+  "date": "2026-12-21",
+  "language": "he",
+  "duration_s": "3109",
+  "normalized": true,
+  "audio": ""
+ },
+ {
   "id": "500568",
   "title": "Parshas Vayechi: Baruch Shem Kevod Malchuso Le'Olam Va'ed",
   "date": "2026-12-20",
@@ -2589,7 +2598,7 @@
   "language": "he",
   "duration_s": "2660",
   "normalized": true,
-  "audio": ""
+  "audio": "https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/425914/425914-t9kcf4.mp3"
  },
  {
   "id": "425043",
@@ -2895,7 +2904,7 @@
   "language": "he",
   "duration_s": "2366",
   "normalized": true,
-  "audio": ""
+  "audio": "https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/416444/416444-t7m75f.mp3"
  },
  {
   "id": "416506",
@@ -3120,7 +3129,7 @@
   "language": "he",
   "duration_s": "3508",
   "normalized": true,
-  "audio": ""
+  "audio": "https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/406948/406948-t5x7j4.mp3"
  },
  {
   "id": "407127",
@@ -3435,7 +3444,7 @@
   "language": "he",
   "duration_s": "2600",
   "normalized": true,
-  "audio": ""
+  "audio": "https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/398692/398692-t3vcyb.mp3"
  },
  {
   "id": "398730",
@@ -3453,7 +3462,7 @@
   "language": "he",
   "duration_s": "2804",
   "normalized": true,
-  "audio": ""
+  "audio": "https://ta-lectures.s3.us-east-005.backblazeb2.com/mp3/398473/398473-t3tlgs.mp3"
  },
  {
   "id": "398137",
