@@ -2691,6 +2691,15 @@
   "audio": "https://download.yutorah.org/2025/959/1157580/chanukah-2025ycq.mp3"
  },
  {
+  "id": "1157238",
+  "title": "Kesuvos Shiur #34 - Retzichah, Kul Kavuah KiMechsah Al Mechsah, Eid Echad By Aggunos,(14b-15a)",
+  "date": "2025-1207T",
+  "language": "en",
+  "duration_s": "2100",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1157238/kesuvos-shiur-34--retzichah-kul-kavuah-kimechsah-al-mechsah-eid-echad-by-aggunos---14b15a.mp3"
+ },
+ {
   "id": "1156828",
   "title": "Inayanei Chanukah 5786",
   "date": "2025-1203T",
@@ -2700,6 +2709,33 @@
   "audio": "https://download.yutorah.org/2025/201682/1156828/inayanei-chanukah5786.mp3"
  },
  {
+  "id": "1160041",
+  "title": "Megillah Shiur#65 YCQ",
+  "date": "2025-12-31",
+  "language": "en",
+  "duration_s": "2460",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/959/1160041/megillah-shiur65ycq.mp3"
+ },
+ {
+  "id": "1159460",
+  "title": "Megillah Shiur#64 YCQ",
+  "date": "2025-12-25",
+  "language": "en",
+  "duration_s": "2160",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/959/1159460/megillah-shiur64ycq.mp3"
+ },
+ {
+  "id": "1159186",
+  "title": "Bechina 2 Chazara Shiur #7",
+  "date": "2025-12-23",
+  "language": "en",
+  "duration_s": "1320",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1159186/bechina-2chazara-shiur-7.mp3"
+ },
+ {
   "id": "1159053",
   "title": "Inyanei Chanukah 5786 #3",
   "date": "2025-12-22",
@@ -2707,6 +2743,51 @@
   "duration_s": "2820",
   "normalized": false,
   "audio": "https://download.yutorah.org/2025/201682/1159053/inyanei-chanukah-5786-3-.mp3"
+ },
+ {
+  "id": "1159054",
+  "title": "Bechina 2 Chazara Shiur #6",
+  "date": "2025-12-22",
+  "language": "en",
+  "duration_s": "2880",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1159054/bechina-2-chazara-shiur-6.mp3"
+ },
+ {
+  "id": "1159056",
+  "title": "Dvar Torah From The Shiur Chanukah Mesiba",
+  "date": "2025-12-22",
+  "language": "en",
+  "duration_s": "900",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1159056/dvar-torah-fromthe-shiur-chanukah-mesiba.mp3"
+ },
+ {
+  "id": "1158702",
+  "title": "Bechina 2 Chazara Shiur #5",
+  "date": "2025-12-18",
+  "language": "en",
+  "duration_s": "1620",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1158702/bechina-2chazara-shiur-5.mp3"
+ },
+ {
+  "id": "1158536",
+  "title": "Bechina 2 Chazara Shiur #4",
+  "date": "2025-12-17",
+  "language": "en",
+  "duration_s": "1920",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1158536/bechina-2chazara-shiur-4.mp3"
+ },
+ {
+  "id": "1158537",
+  "title": "Bechina 2 Chazara Shiur #3",
+  "date": "2025-12-17",
+  "language": "en",
+  "duration_s": "540",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1158537/bechina-2chazara-shiur-3.mp3"
  },
  {
   "id": "1158548",
@@ -2725,5 +2806,95 @@
   "duration_s": "3060",
   "normalized": false,
   "audio": "https://download.yutorah.org/2025/213696/1158385/the-rav-onchanukah-3.mp3"
+ },
+ {
+  "id": "1158463",
+  "title": "Megillah Shiur#63 YCQ",
+  "date": "2025-12-16",
+  "language": "en",
+  "duration_s": "2160",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/959/1158463/megillah-shiur63ycq.mp3"
+ },
+ {
+  "id": "1158195",
+  "title": "The Rav onChanukah #1",
+  "date": "2025-12-15",
+  "language": "en",
+  "duration_s": "2700",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/213696/1158195/the-rav-onchanukah-1.mp3"
+ },
+ {
+  "id": "1158196",
+  "title": "The Rav onChanukah #2",
+  "date": "2025-12-15",
+  "language": "en",
+  "duration_s": "3240",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/213696/1158196/the-rav-onchanukah-2.mp3"
+ },
+ {
+  "id": "1158198",
+  "title": "Bechina 2 Chazara Shiur #1",
+  "date": "2025-12-15",
+  "language": "en",
+  "duration_s": "1560",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1158198/bechina-2chazara-shiur-1.mp3"
+ },
+ {
+  "id": "1158266",
+  "title": "Bechina 2 Chazara Shiur #2",
+  "date": "2025-12-15",
+  "language": "en",
+  "duration_s": "1320",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1158266/bechina-2chazara-shiur-2.mp3"
+ },
+ {
+  "id": "1157878",
+  "title": "Kesuvos Shiur #38 - Rov and Chazka, Bittul B'Shishim, Almanas Isah(14a)",
+  "date": "2025-12-11",
+  "language": "en",
+  "duration_s": "1560",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1157878/kesuvos-shiur-38--rov-and-chazka-bittul-b%27shishim-almanas-isah-14a.mp3"
+ },
+ {
+  "id": "1157524",
+  "title": "KesuvosShiur #36 - Safek Nefashos LeHakel, Techilas Dino Shel Adam, Migo BiMakom Chazaka, Nemanus BaalDin, Makkos for Yichud (12a-12b)",
+  "date": "2025-12-09",
+  "language": "en",
+  "duration_s": "1440",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1157524/kesuvos-shiur-36--safek-nefashos-lehakel-techilas-dino-shel-adam-migo-bimakom-chazaka-nemanus-baal-din-makkosfor-yichud-12a-12b.mp3"
+ },
+ {
+  "id": "1157431",
+  "title": "Kesuvos Shiur #35 - Machalos Assuros, Mechtzah Al Mechtzah, Gezeira Dirabanan, Ribbis, RuboKiKulo (15a-15b)",
+  "date": "2025-12-08",
+  "language": "en",
+  "duration_s": "1980",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1157431/kesuvos-shiur-35--machalos-assuros-mechtzah-al-mechtzah-gezeira-dirabanan-ribbis-rubo-kikulo-15a15b.mp3"
+ },
+ {
+  "id": "1156990",
+  "title": "KesuvosShiur #33 - Chalal, Mayim Shein Lehem Sof, Miut HaMatzoi, Almanas Isah (13b14a)",
+  "date": "2025-12-04",
+  "language": "en",
+  "duration_s": "1380",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1156990/kesuvos-shiur-33--chalal-mayim-shein-lehem-sof-miut-hamatzoi-almanas-isah-13b14a.mp3"
+ },
+ {
+  "id": "1156674",
+  "title": "MegillahShiur#62 YCQ",
+  "date": "2025-12-02",
+  "language": "en",
+  "duration_s": "2280",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/959/1156674/megillah-shiur62ycq.mp3"
  }
 ]
