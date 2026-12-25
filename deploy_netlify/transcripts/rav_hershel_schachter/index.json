@@ -3112,5 +3112,239 @@
   "duration_s": "2580",
   "normalized": false,
   "audio": "https://download.yutorah.org/2025/201682/1154607/mishnah-berurahilchos-tefillin-4---siman-27629.mp3"
+ },
+ {
+  "id": "1154318",
+  "title": "ParshasChayei Sarah",
+  "date": "2025-11-14",
+  "language": "en",
+  "duration_s": "2220",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1154318/parshas-chayeisarah.mp3"
+ },
+ {
+  "id": "1154084",
+  "title": "EvenHaEzer Siman 6 - Challas Chutz LaAretz, Safek Cohen, RaichHaGet",
+  "date": "2025-11-13",
+  "language": "en",
+  "duration_s": "3240",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1154084/-even-haezersiman-6---challas-chutz-laaretz-safek-cohen-raichhaget.mp3"
+ },
+ {
+  "id": "1153897",
+  "title": "The Rav onSeudos Shabbos, Kiddush, Bentching, and Shomea Ke'oneh",
+  "date": "2025-11-12",
+  "language": "en",
+  "duration_s": "2520",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/213696/1153897/the-rav-on-seudosshabbos-kiddush-bentching-and-shomeake%27oneh.mp3"
+ },
+ {
+  "id": "1153911",
+  "title": "Kesuvos Shiur #24- Isha Assura L'Baalah, Eid Echad Neman LeAtzmo, Shavyah Anafshei ChatichaD'Issura, Amasla (9b-10a)",
+  "date": "2025-11-12",
+  "language": "en",
+  "duration_s": "960",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1153911/kesuvos-shiur-24-isha-assura-l%27baalah-eid-echad-neman-leatzmo--shavyah-anafshei-chaticha-d%27issura-amasla-9b10a.mp3"
+ },
+ {
+  "id": "1153813",
+  "title": "Mishnah Berura Hilchos Tefillin 2 - Siman 25:12-13",
+  "date": "2025-11-11",
+  "language": "en",
+  "duration_s": "2580",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1153813/mishnah-berurahilchos-tefillin-2---siman-251213.mp3"
+ },
+ {
+  "id": "1153814",
+  "title": "Kesuvos Shiur #22- Eid Echad, Eidus LeKiyum HaDavar, Zachin L'Adam SheLoBifanav, Get Al Tnai (9a-10a)",
+  "date": "2025-11-11",
+  "language": "en",
+  "duration_s": "2100",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1153814/kesuvos-shiur-22-eid-echad-eidus-lekiyum-hadavar-zachin-l%27adam-shelo-bifanav-get-al-tnai-9a10a.mp3"
+ },
+ {
+  "id": "1153815",
+  "title": "Kesuvos Shiur #23- Ger Katan, Zachin L'Adam, Sfeikos, SheLo Tehai Chotae Niskar,Pesach Pasuach (9a-11b)",
+  "date": "2025-11-11",
+  "language": "en",
+  "duration_s": "1560",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1153815/kesuvos-shiur-23-ger-katan-zachin-l%27adam-sfeikos-shelo-tehai-chotae-niskar-pesach-pasuach-9a11b.mp3"
+ },
+ {
+  "id": "1153828",
+  "title": "MegillahShiur#59 YCQ",
+  "date": "2025-11-11",
+  "language": "en",
+  "duration_s": "2220",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/959/1153828/megillah-shiur59ycq.mp3"
+ },
+ {
+  "id": "1153467",
+  "title": "Mishnah Berura Hilchos Tefillin 1 - Siman 2425",
+  "date": "2025-11-09",
+  "language": "en",
+  "duration_s": "2400",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1153467/mishnah-berurahilchos-tefillin-1---siman-2425.mp3"
+ },
+ {
+  "id": "1153206",
+  "title": "Kesuvos Shiur #20- Source for Dinnim Dirabanan, Sfiek Sfieka, Yichud and Stira,Shavyah Anafshei Chaticha D'Issura (9a)",
+  "date": "2025-11-06",
+  "language": "en",
+  "duration_s": "1260",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1153206/kesuvos-shiur-20-source-for-dinnim-dirabanan-sfiek-sfieka-yichud-and-stira-shavyah-anafshei-chaticha-d%27issura9a.mp3"
+ },
+ {
+  "id": "1153012",
+  "title": "MishnahBerura Hilchos Hanhagos HaAdam BaBoker - Siman 18-23",
+  "date": "2025-11-05",
+  "language": "en",
+  "duration_s": "2520",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1153012/mishnah-berurahilchos-hanhagos-haadam-baboker---siman-1823.mp3"
+ },
+ {
+  "id": "1153067",
+  "title": "Bechina 1Chazara Shiur #9",
+  "date": "2025-11-05",
+  "language": "en",
+  "duration_s": "1860",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1153067/bechina-1-chazarashiur-9.mp3"
+ },
+ {
+  "id": "1153071",
+  "title": "Katz KollelBeitzah 9a: הפרשת חלה בשבתויו\"ט",
+  "date": "2025-11-05",
+  "language": "en",
+  "duration_s": "2520",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/47660/1153071/katz-kollelbeitzah-9a-%D7%94%D7%A4%D7%A8%D7%A9%D7%AA-%D7%97%D7%9C%D7%94-%D7%91%D7%A9%D7%91%D7%AA%D7%95%D7%99%D7%95%22%D7%98.mp3"
+ },
+ {
+  "id": "1152861",
+  "title": "MishnahBerura Hilchos Hanhagos HaAdam BaBoker - Siman 14:3-17:3",
+  "date": "2025-11-04",
+  "language": "en",
+  "duration_s": "2640",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1152861/mishnah-berurahilchos-hanhagos-haadam-baboker---siman-143173.mp3"
+ },
+ {
+  "id": "1152915",
+  "title": "Bechina 1 Chazara Shiur #8",
+  "date": "2025-11-04",
+  "language": "en",
+  "duration_s": "1440",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1152915/bechina-1-chazarashiur-8.mp3"
+ },
+ {
+  "id": "1152938",
+  "title": "MegillahShiur#58 YCQ",
+  "date": "2025-11-04",
+  "language": "en",
+  "duration_s": "2040",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/959/1152938/megillah-shiur58ycq.mp3"
+ },
+ {
+  "id": "1152696",
+  "title": "Bechina 1 Chazara Shiur #7",
+  "date": "2025-11-03",
+  "language": "en",
+  "duration_s": "2220",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1152696/bechina-1-chazarashiur-7.mp3"
+ },
+ {
+  "id": "1152202",
+  "title": "Bechina 1 Chazara Shiur #5",
+  "date": "2025-1030T",
+  "language": "en",
+  "duration_s": "2220",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1152202/bechina-1-chazarashiur-5.mp3"
+ },
+ {
+  "id": "1152229",
+  "title": "Mishnah Berura Hilchos Hanhagos HaAdam BaBoker - Siman 10:811:5",
+  "date": "2025-1030T",
+  "language": "en",
+  "duration_s": "2520",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1152229/mishnah-berurahilchos-hanhagos-haadam-baboker---siman-108115.mp3"
+ },
+ {
+  "id": "1151932",
+  "title": "YorehDe'ah Semicha Chabura: Ta'am K'ikar, Davar Sh'yesh lo Matirin, &Chaticha Na'asis Neveilah",
+  "date": "2025-1029T",
+  "language": "en",
+  "duration_s": "240",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1151932/yoreh-de%27ahsemicha-chabura-ta%27am-k%27ikar-davar-sh%27yesh-lo-matirin--chaticha-na%27asisneveilah.mp3"
+ },
+ {
+  "id": "1150723",
+  "title": "Kesuvos Shiur#15 - Nevuas Bilam, Mitoch, Machshe’erei Ochel Nefesh(6b)",
+  "date": "2025-1019T",
+  "language": "en",
+  "duration_s": "300",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1150723/kesuvos-shiur-15--nevuas-bilam-mitoch-machshe%E2%80%99erei-ochel-nefesh6b.mp3"
+ },
+ {
+  "id": "1152204",
+  "title": "The Rav onShlichusayhu and Semicha",
+  "date": "2025-10-30",
+  "language": "en",
+  "duration_s": "2760",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/213696/1152204/the-rav-onshlichusayhu-andsemicha.mp3"
+ },
+ {
+  "id": "1151930",
+  "title": "MishnahBerura Hilchos Hanhagos HaAdam BaBoker - Siman 9-10:7",
+  "date": "2025-10-29",
+  "language": "en",
+  "duration_s": "3180",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1151930/mishnah-berurahilchos-hanhagos-haadam-baboker---siman-9107.mp3"
+ },
+ {
+  "id": "1151971",
+  "title": "Bechina 1Chazara Shiur #4",
+  "date": "2025-10-29",
+  "language": "en",
+  "duration_s": "900",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1151971/bechina-1-chazarashiur-4.mp3"
+ },
+ {
+  "id": "1151752",
+  "title": "Bechina 1 Chazara Shiur #3",
+  "date": "2025-10-28",
+  "language": "en",
+  "duration_s": "480",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/201682/1151752/bechina-1-chazarashiur-3.mp3"
+ },
+ {
+  "id": "1151861",
+  "title": "Megillah Shiur#57 YCQ",
+  "date": "2025-10-28",
+  "language": "en",
+  "duration_s": "1920",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2025/959/1151861/megillah-shiur57ycq.mp3"
  }
 ]
