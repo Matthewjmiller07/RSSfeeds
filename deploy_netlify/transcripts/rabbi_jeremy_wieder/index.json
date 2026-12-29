@@ -10098,6 +10098,24 @@
   "audio": "https://download.yutorah.org/2016/11512/862571/hukkot-hagoyyim.mp3"
  },
  {
+  "id": "862458",
+  "title": "Basar be-Halav 2: Mishnayot--YesodeiBittul",
+  "date": "2016-0907T",
+  "language": "en",
+  "duration_s": "840",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/862458/basar-be-halav-2mishnayot--yesodeibittul.mp3"
+ },
+ {
+  "id": "862460",
+  "title": "Basar be-Halav 3: Mishnayot--YesodeiBittul",
+  "date": "2016-0907T",
+  "language": "en",
+  "duration_s": "1140",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/862460/basar-be-halav-3mishnayot--yesodeibittul.mp3"
+ },
+ {
   "id": "862461",
   "title": "Basar be-Halav 4: Mishnayot--YesodeiBittul",
   "date": "2016-0907T",
@@ -10114,6 +10132,177 @@
   "duration_s": "960",
   "normalized": false,
   "audio": "https://download.yutorah.org/2016/11512/862462/basar-be-halav-5bittul--ta%27am-kefeilashishim.mp3"
+ },
+ {
+  "id": "864257",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2016-09-29",
+  "language": "en",
+  "duration_s": "180",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/864257/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "864281",
+  "title": "Basar be-Halav 21: YD 99:1-4",
+  "date": "2016-09-29",
+  "language": "en",
+  "duration_s": "840",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/864281/basar-be-halav-21yd-991-4.mp3"
+ },
+ {
+  "id": "864049",
+  "title": "Basar be-Halav 19: YD 98:4-10",
+  "date": "2016-09-27",
+  "language": "en",
+  "duration_s": "600",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/864049/basar-be-halav-19yd-984-10.mp3"
+ },
+ {
+  "id": "863604",
+  "title": "Basar be-Halav 12: YD 98:2-3",
+  "date": "2016-09-21",
+  "language": "en",
+  "duration_s": "420",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/863604/basar-be-halav-12yd-982-3.mp3"
+ },
+ {
+  "id": "863605",
+  "title": "Basar be-Halav 13: YD 98:2-3",
+  "date": "2016-09-21",
+  "language": "en",
+  "duration_s": "660",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/863605/basar-be-halav-13yd-982-3.mp3"
+ },
+ {
+  "id": "863606",
+  "title": "Basar be-Halav 14: Gid ha-Nasheh",
+  "date": "2016-09-21",
+  "language": "en",
+  "duration_s": "3060",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/863606/basar-be-halav-14gid-ha-nasheh.mp3"
+ },
+ {
+  "id": "863607",
+  "title": "Basar be-Halav 15: Hana\"n",
+  "date": "2016-09-21",
+  "language": "en",
+  "duration_s": "1320",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/863607/basar-be-halav-15hana%22n.mp3"
+ },
+ {
+  "id": "863390",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2016-09-19",
+  "language": "en",
+  "duration_s": "3240",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/863390/-kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "862953",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2016-09-14",
+  "language": "en",
+  "duration_s": "120",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/862953/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "862361",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2016-09-06",
+  "language": "en",
+  "duration_s": "3360",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/862361/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "862033",
+  "title": "Basar be-Halav 1: Mishnayot--YesodeiBittul",
+  "date": "2016-0829T",
+  "language": "en",
+  "duration_s": "540",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/862033/basar-be-halav-1mishnayot--yesodeibittul.mp3"
+ },
+ {
+  "id": "860856",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2016-08-01",
+  "language": "en",
+  "duration_s": "3060",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/860856/-kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "860857",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2016-08-01",
+  "language": "en",
+  "duration_s": "None",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/860857/-kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "860306",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2016-07-20",
+  "language": "en",
+  "duration_s": "3300",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/860306/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "859898",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud withRabbi Dr. Jeremy Wieder",
+  "date": "2016-07-11",
+  "language": "en",
+  "duration_s": "None",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/859898/-kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "859022",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2016-06-20",
+  "language": "en",
+  "duration_s": "660",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/859022/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "858161",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur inTalmud with Rabbi Dr. Jeremy Wieder",
+  "date": "2016-06-01",
+  "language": "en",
+  "duration_s": "240",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/858161/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "856842",
+  "title": "Aveilut Shi'ur 4: YD 341",
+  "date": "2016-0509T",
+  "language": "en",
+  "duration_s": "1560",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/856842/aveilut-shi%27ur-4yd-341.mp3"
+ },
+ {
+  "id": "856844",
+  "title": "AveilutShi'ur 6: YD 346-360",
+  "date": "2016-0509T",
+  "language": "en",
+  "duration_s": "3060",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/856844/aveilut-shi%27ur-6yd-346-360.mp3"
  },
  {
   "id": "853470",
