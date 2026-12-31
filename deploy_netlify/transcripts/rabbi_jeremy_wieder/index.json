@@ -10287,6 +10287,24 @@
   "audio": "https://download.yutorah.org/2016/30160/858161/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
  },
  {
+  "id": "856823",
+  "title": "Niddah Shi'ur 90: Arba'imSe'ah",
+  "date": "2016-0509T",
+  "language": "en",
+  "duration_s": "1740",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/856823/niddah-shi%27ur-90arba%27im-se%27ah.mp3"
+ },
+ {
+  "id": "856824",
+  "title": "Niddah Shi'ur 91: Rivers",
+  "date": "2016-0509T",
+  "language": "en",
+  "duration_s": "1080",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/856824/niddah-shi%27ur-91rivers.mp3"
+ },
+ {
   "id": "856825",
   "title": "Niddah Shi'ur 92: Rivers",
   "date": "2016-0509T",
@@ -10393,6 +10411,141 @@
   "duration_s": "3060",
   "normalized": false,
   "audio": "https://download.yutorah.org/2016/11512/856844/aveilut-shi%27ur-6yd-346-360.mp3"
+ },
+ {
+  "id": "857767",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2016-05-24",
+  "language": "en",
+  "duration_s": "3180",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/857767/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "857326",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2016-05-17",
+  "language": "en",
+  "duration_s": "120",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/857326/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "856840",
+  "title": "AveilutShi'ur 2: YD 340",
+  "date": "2016-05-09",
+  "language": "en",
+  "duration_s": "960",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/856840/aveilut-shi%27ur-2yd-340.mp3"
+ },
+ {
+  "id": "856843",
+  "title": "AveilutShi'ur 5: YD 342-345",
+  "date": "2016-05-09",
+  "language": "en",
+  "duration_s": "2040",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/856843/aveilut-shi%27ur-5yd-342-345.mp3"
+ },
+ {
+  "id": "856362",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2016-05-02",
+  "language": "en",
+  "duration_s": "360",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/856362/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "855072",
+  "title": "Niddah Shi'ur 89: Arba'imSe'ah",
+  "date": "2016-0405T",
+  "language": "en",
+  "duration_s": "720",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/855072/niddah-shi%27ur-89arba%27im-se%27ah.mp3"
+ },
+ {
+  "id": "855073",
+  "title": "Niddah Shi'ur 88: YD 200",
+  "date": "2016-0405T",
+  "language": "en",
+  "duration_s": "2100",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/11512/855073/niddah-shi%27ur-88yd-200.mp3"
+ },
+ {
+  "id": "854884",
+  "title": "The Response of the Rasha vs. the Response of the Chacham and the textof Devarim 6-20",
+  "date": "2016-0403T",
+  "language": "en",
+  "duration_s": "2580",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/1129/854884/the-response-of-therasha-vs.-the-response-of-the-chacham-and-the-text-of-devarim-620.mp3"
+ },
+ {
+  "id": "855989",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2016-04-18",
+  "language": "en",
+  "duration_s": "3540",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/855989/-kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "855464",
+  "title": "KJ'sDr. William Major Memorial Advanced Shiur in Talmud with Rabbi Dr. JeremyWieder",
+  "date": "2016-04-11",
+  "language": "en",
+  "duration_s": "3300",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/855464/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "855469",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2016-04-11",
+  "language": "en",
+  "duration_s": "3120",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/855469/kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "855471",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2016-04-11",
+  "language": "en",
+  "duration_s": "60",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/855471/-kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "855168",
+  "title": "KJ's Dr. William Major Memorial Advanced Shiur in Talmud with RabbiDr. Jeremy Wieder",
+  "date": "2016-04-06",
+  "language": "en",
+  "duration_s": "2700",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/30160/855168/-kj%27s-dr.-williammajor-memorial-advanced-shiur-in-talmud-with-rabbi-dr.-jeremywieder.mp3"
+ },
+ {
+  "id": "854639",
+  "title": "Niddah: Behina 3",
+  "date": "2016-0330T",
+  "language": "en",
+  "duration_s": "1560",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/13743/854639/niddah-behina3.mp3"
+ },
+ {
+  "id": "853817",
+  "title": "Niddah Shi'ur 87: YD 199",
+  "date": "2016-0317T",
+  "language": "en",
+  "duration_s": "720",
+  "normalized": false,
+  "audio": "https://download.yutorah.org/2016/13743/853817/niddah-shi%27ur-87yd-199.mp3"
  },
  {
   "id": "853470",
