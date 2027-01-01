@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T04:43:07Z",
+ "generated_at": "2027-01-01T04:43:04Z",
  "total": {
   "count": 2284,
   "seconds": 3277920,
@@ -11,20 +11,16 @@
   }
  },
  "transcribed": {
-  "count": 1190,
-  "seconds": 1817400,
+  "count": 1208,
+  "seconds": 1840080,
   "by_lang": {
    "en": {
-    "count": 1190,
-    "seconds": 1817400
+    "count": 1208,
+    "seconds": 1840080
    }
   }
  },
  "daily": [
-  {
-   "date": "2026-12-18",
-   "count": 24
-  },
   {
    "date": "2026-12-19",
    "count": 20
@@ -75,7 +71,11 @@
   },
   {
    "date": "2026-12-31",
-   "count": 4
+   "count": 19
+  },
+  {
+   "date": "2027-01-01",
+   "count": 3
   }
  ]
 }
