@@ -1,10 +1,37 @@
 [
  {
+  "id": "503666",
+  "title": "מסר קצר לפרשת שמות",
+  "date": "2027-01-01",
+  "language": "he",
+  "duration_s": "872",
+  "normalized": true,
+  "audio": ""
+ },
+ {
+  "id": "503670",
+  "title": "Parshas Shemos: Using Non-Jewish Names",
+  "date": "2027-01-01",
+  "language": "en",
+  "duration_s": "2294",
+  "normalized": false,
+  "audio": ""
+ },
+ {
   "id": "503408",
   "title": "Hilchos Nidah #3 נאמנות הרופאים Do we believe Doctors - Part 1 (@ Beis Medrash L'Horaah Toras Ephraim Shlomo)",
   "date": "2026-12-31",
   "language": "en",
   "duration_s": "1757",
+  "normalized": false,
+  "audio": ""
+ },
+ {
+  "id": "503647",
+  "title": "Short Thought for Parshas Shemos",
+  "date": "2026-12-31",
+  "language": "en",
+  "duration_s": "632",
   "normalized": false,
   "audio": ""
  },
